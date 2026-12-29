@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "repo": "DartLab-Genome",
+  "tag": "v0.1.0-preview",
+  "commit": "31a25e2",
+  "python": "3.13.18",
+  "probes": 1200,
+  "timestamp": "2026-12-29T00:00:00Z",
+  "seed": 20261229,
+  "valid_total": 614,
+  "invalid_total": 586,
+  "determinism_mismatches": 0,
+  "input_mutations": 0,
+  "raw_exception_types": {
+   "ValueError": 581,
+   "TypeError": 2,
+   "KeyError": 3
+  },
+  "raw_error_messages_with_field_name": 280
+ },
+ "engines": {
+  "regret_matching.regret": {
+   "valid_probes": 123,
+   "valid_accepted_raw": 123,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 118,
+   "invalid_rejected_raw": 118,
+   "invalid_silently_accepted_raw": 0
+  },
+  "push_sum.push_sum": {
+   "valid_probes": 122,
+   "valid_accepted_raw": 122,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 118,
+   "invalid_rejected_raw": 118,
+   "invalid_silently_accepted_raw": 0
+  },
+  "ramsey.ramsey": {
+   "valid_probes": 4,
+   "valid_accepted_raw": 4,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 9,
+   "invalid_rejected_raw": 9,
+   "invalid_silently_accepted_raw": 0
+  },
+  "connectivity.graph": {
+   "valid_probes": 122,
+   "valid_accepted_raw": 122,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 114,
+   "invalid_rejected_raw": 114,
+   "invalid_silently_accepted_raw": 0
+  },
+  "queue_mm1.queue": {
+   "valid_probes": 123,
+   "valid_accepted_raw": 123,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 114,
+   "invalid_rejected_raw": 114,
+   "invalid_silently_accepted_raw": 0
+  },
+  "causal.estimate": {
+   "valid_probes": 120,
+   "valid_accepted_raw": 120,
+   "valid_rejected_raw": 0,
+   "invalid_probes": 113,
+   "invalid_rejected_raw": 113,
+   "invalid_silently_accepted_raw": 0
+  }
+ },
+ "adapter": {
+  "regret_matching.regret": {
+   "valid_passed": 123,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 118,
+   "invalid_accepted": 0
+  },
+  "push_sum.push_sum": {
+   "valid_passed": 122,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 118,
+   "invalid_accepted": 0
+  },
+  "ramsey.ramsey": {
+   "valid_passed": 4,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 9,
+   "invalid_accepted": 0
+  },
+  "connectivity.graph": {
+   "valid_passed": 122,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 114,
+   "invalid_accepted": 0
+  },
+  "queue_mm1.queue": {
+   "valid_passed": 123,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 114,
+   "invalid_accepted": 0
+  },
+  "causal.estimate": {
+   "valid_passed": 120,
+   "valid_failed": 0,
+   "invalid_rejected_structured": 113,
+   "invalid_accepted": 0
+  }
+ },
+ "non_valueerror_labels": [
+  [
+   "causal.estimate",
+   "top_none",
+   "TypeError",
+   "'NoneType' object is not subscriptable"
+  ],
+  [
+   "causal.estimate",
+   "top_list",
+   "TypeError",
+   "list indices must be integers or slices, not str"
+  ],
+  [
+   "causal.estimate",
+   "missing_all",
+   "KeyError",
+   "'protocol'"
+  ],
+  [
+   "causal.estimate",
+   "missing_protocol",
+   "KeyError",
+   "'protocol'"
+  ],
+  [
+   "causal.estimate",
+   "missing_rows",
+   "KeyError",
+   "'rows'"
+  ]
+ ],
+ "special_probes": {
+  "causal_no_edges_valid_protocol": {
+   "protocol": {
+    "treatment": "t",
+    "outcome": "y",
+    "estimand": "ATE",
+    "selection": "unselected",
+    "confounders": [],
+    "mediators": [],
+    "colliders": [],
+    "adjust": [],
+    "observed": [
+     "t",
+     "y"
+    ],
+    "edges": [],
+    "consistency": true,
+    "exchangeability": true,
+    "measurement": true,
+    "temporal_order": true,
+    "no_interference": true,
+    "positivity": true
+   },
+   "identify": {
+    "status": "ABSTAIN",
+    "reason": "unknown node"
+   }
+  },
+  "causal_direct_effect_protocol": {
+   "identify": {
+    "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+    "method": "backdoor",
+    "adjust": []
+   }
+  }
+ }
+}
